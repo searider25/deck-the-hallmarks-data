@@ -1,20 +1,20 @@
 {
-  "asOf": "November 27, 2026",
-  "checkedAt": "2026-11-27T08:33:00-05:00",
-  "note": "Vote counts rose for nine films. Our Holiday Playbook received its first published rating. Mr. & Mrs. Christmas pages disagreed. Christmas Delivered still unrated.",
+  "asOf": "November 28, 2026",
+  "checkedAt": "2026-11-28T08:30:00-05:00",
+  "note": "Vote counts rose for several films. Mr. & Mrs. Christmas updated from ratings page to 5.8 (465). Christmas Delivered received its first published rating. My Christmas Cowboy pages disagreed.",
   "films": {
     "setups": {"tt": "tt40644230", "title": "'Tis the Season for Setups", "rating": 6.1, "votes": 488},
     "bears": {"tt": "tt43662087", "title": "Holiday Touchdown: A Bears Love Story", "rating": 7.2, "votes": 900},
-    "mr-mrs": {"tt": "tt46070651", "title": "Mr. & Mrs. Christmas", "rating": 5.9, "votes": 458},
+    "mr-mrs": {"tt": "tt46070651", "title": "Mr. & Mrs. Christmas", "rating": 5.8, "votes": 465},
     "wonderlanes": {"tt": "tt46071555", "title": "Winter Wonderlanes", "rating": 5.8, "votes": 432},
-    "forgotten": {"tt": "tt46071998", "title": "Forgotten Holiday", "rating": 7.0, "votes": 596},
+    "forgotten": {"tt": "tt46071998", "title": "Forgotten Holiday", "rating": 7.0, "votes": 597},
     "what-if": {"tt": "tt46072491", "title": "What If Christmas", "rating": 6.7, "votes": 498},
-    "whos-coming": {"tt": "tt43636041", "title": "Who's Coming for Christmas?", "rating": 6.8, "votes": 454},
+    "whos-coming": {"tt": "tt43636041", "title": "Who's Coming for Christmas?", "rating": 6.8, "votes": 460},
     "st-nick": {"tt": "tt43749818", "title": "Adopting St. Nick", "rating": 7.1, "votes": 476},
     "danish": {"tt": "tt46066911", "title": "A Danish Christmas", "rating": 6.4, "votes": 527},
     "merry-memories": {"tt": "tt46075438", "title": "Merry Memories", "rating": 5.7, "votes": 254},
-    "unplugged": {"tt": "tt46075500", "title": "Holiday Unplugged", "rating": 6.4, "votes": 372},
-    "promises": {"tt": "tt46075510", "title": "A Season of Promises", "rating": 7.0, "votes": 451},
+    "unplugged": {"tt": "tt46075500", "title": "Holiday Unplugged", "rating": 6.5, "votes": 402},
+    "promises": {"tt": "tt46075510", "title": "A Season of Promises", "rating": 7.0, "votes": 494},
     "cowboy": {"tt": "tt46075976", "title": "My Christmas Cowboy", "rating": 6.2, "votes": 394},
     "nights-before": {"tt": "tt46076002", "title": "The Nights Before Christmas", "rating": 8.2, "votes": 972},
     "mimosas": {"tt": "tt46076026", "title": "Mistletoe and Mimosas", "rating": 6.2, "votes": 322},
@@ -23,7 +23,7 @@
     "double-booked": {"tt": "tt46064711", "title": "Double Booked for the Holidays", "rating": 6.5, "votes": 234},
     "secret": {"tt": "tt46076602", "title": "The Most Wonderful Secret", "rating": null, "votes": null},
     "snowflake": {"tt": "tt46076619", "title": "The Snowflake Effect", "rating": null, "votes": null},
-    "delivered": {"tt": "tt41442843", "title": "Christmas Delivered", "rating": null, "votes": null},
+    "delivered": {"tt": "tt41442843", "title": "Christmas Delivered", "rating": 7.2, "votes": 41},
     "feast": {"tt": "tt43655245", "title": "The Christmas Eve Feast", "rating": null, "votes": null},
     "return-santa": {"tt": "tt46076498", "title": "Return to Santa", "rating": null, "votes": null},
     "disney": {"tt": "tt39126701", "title": "Holiday Ever After: A Disney World Wish Come True", "rating": null, "votes": null},
@@ -39,8 +39,8 @@
     "save-the-date": {"tt": "tt46076940", "title": "Save the Date for Christmas", "rating": null, "votes": null}
   },
   "feeds": [
-    {"id": "imdb", "name": "IMDb user ratings", "status": "partial", "summary": "Morning check November 27. Vote rises for Setups, Bears, Winter Wonderlanes, Forgotten Holiday, What If Christmas, Who's Coming for Christmas?, Adopting St. Nick, A Danish Christmas, and The Nights Before Christmas. Our Holiday Playbook first rating 6.4 (217). Mr. & Mrs. Christmas kept at 5.9 (458) because the pages disagreed. Christmas Delivered and seventeen other films remain unrated."},
-    {"id": "slate", "name": "Hallmark premiere slate", "status": "unchanged", "summary": "Christmas Delivered still premieres November 26 at 8:00 p.m. ET with Autumn Reeser, Wes Brown, and Linda Darlow."},
+    {"id": "imdb", "name": "IMDb user ratings", "status": "partial", "summary": "Morning check November 28. Mr. & Mrs. Christmas updated to 5.8 (465) from ratings page. Vote rises for Forgotten Holiday, Who's Coming for Christmas?, Holiday Unplugged, and A Season of Promises. Christmas Delivered first rating 7.2 (41). My Christmas Cowboy kept at 6.2 (394) because the pages disagreed. Christmas in Blue Dog Valley ratings page did not load. Several films remain unrated."},
+    {"id": "slate", "name": "Hallmark premiere slate", "status": "unchanged", "summary": "Christmas Delivered premiered November 26 at 8:00 p.m. ET with Autumn Reeser, Wes Brown, and Linda Darlow. The Most Wonderful Secret premieres today."},
     {"id": "bsg", "name": "Battlestar Galactica cast check", "status": "unchanged", "summary": "Paul Campbell as Billy Keikeya in Return to Santa is still the only billed Galactica veteran."},
     {"id": "specials", "name": "Countdown specials", "status": "unchanged", "summary": "December 5 at 10:00 p.m. ET remains the Bennett and Peterman special, not one of the 34 films."}
   ]
