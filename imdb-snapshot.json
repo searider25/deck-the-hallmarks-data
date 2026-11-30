@@ -1,18 +1,18 @@
 {
-  "asOf": "November 29, 2026",
-  "checkedAt": "2026-11-29T08:30:00-05:00",
-  "note": "Vote counts rose for several films. Christmas in Blue Dog Valley received its first published rating. Double Booked for the Holidays rating updated from ratings page.",
+  "asOf": "November 30, 2026",
+  "checkedAt": "2026-11-30T08:33:00-05:00",
+  "note": "Vote counts rose for several films. Winter Wonderlanes and Merry Memories ratings decreased slightly. Several recent titles kept null because ratings pages did not load separately.",
   "films": {
-    "setups": {"tt": "tt40644230", "title": "'Tis the Season for Setups", "rating": 6.1, "votes": 494},
+    "setups": {"tt": "tt40644230", "title": "'Tis the Season for Setups", "rating": 6.1, "votes": 499},
     "bears": {"tt": "tt43662087", "title": "Holiday Touchdown: A Bears Love Story", "rating": 7.2, "votes": 919},
-    "mr-mrs": {"tt": "tt46070651", "title": "Mr. & Mrs. Christmas", "rating": 5.8, "votes": 470},
-    "wonderlanes": {"tt": "tt46071555", "title": "Winter Wonderlanes", "rating": 5.8, "votes": 432},
-    "forgotten": {"tt": "tt46071998", "title": "Forgotten Holiday", "rating": 7.0, "votes": 616},
+    "mr-mrs": {"tt": "tt46070651", "title": "Mr. & Mrs. Christmas", "rating": 5.8, "votes": 484},
+    "wonderlanes": {"tt": "tt46071555", "title": "Winter Wonderlanes", "rating": 5.7, "votes": 447},
+    "forgotten": {"tt": "tt46071998", "title": "Forgotten Holiday", "rating": 7.0, "votes": 624},
     "what-if": {"tt": "tt46072491", "title": "What If Christmas", "rating": 6.7, "votes": 498},
-    "whos-coming": {"tt": "tt43636041", "title": "Who's Coming for Christmas?", "rating": 6.8, "votes": 460},
+    "whos-coming": {"tt": "tt43636041", "title": "Who's Coming for Christmas?", "rating": 6.8, "votes": 470},
     "st-nick": {"tt": "tt43749818", "title": "Adopting St. Nick", "rating": 7.1, "votes": 476},
     "danish": {"tt": "tt46066911", "title": "A Danish Christmas", "rating": 6.4, "votes": 542},
-    "merry-memories": {"tt": "tt46075438", "title": "Merry Memories", "rating": 5.7, "votes": 254},
+    "merry-memories": {"tt": "tt46075438", "title": "Merry Memories", "rating": 5.6, "votes": 272},
     "unplugged": {"tt": "tt46075500", "title": "Holiday Unplugged", "rating": 6.5, "votes": 402},
     "promises": {"tt": "tt46075510", "title": "A Season of Promises", "rating": 7.0, "votes": 494},
     "cowboy": {"tt": "tt46075976", "title": "My Christmas Cowboy", "rating": 6.2, "votes": 449},
@@ -39,8 +39,8 @@
     "save-the-date": {"tt": "tt46076940", "title": "Save the Date for Christmas", "rating": null, "votes": null}
   },
   "feeds": [
-    {"id": "imdb", "name": "IMDb user ratings", "status": "partial", "summary": "Morning check November 29. Vote rises for 'Tis the Season for Setups, Holiday Touchdown, Mr. & Mrs. Christmas, Forgotten Holiday, A Danish Christmas, and My Christmas Cowboy. Christmas in Blue Dog Valley first rating 7.0 (391). Double Booked for the Holidays updated to 6.3 (321). Several recent films kept null because only glued title-page strings were available or ratings pages did not load separately."},
-    {"id": "slate", "name": "Hallmark premiere slate", "status": "unchanged", "summary": "Eight Nights for Love and Miles to Christmas premiere today, November 29. The Most Wonderful Secret and Holiday Ever After aired yesterday."},
+    {"id": "imdb", "name": "IMDb user ratings", "status": "partial", "summary": "Morning check November 30. Vote rises for 'Tis the Season for Setups, Mr. & Mrs. Christmas, Forgotten Holiday, Who's Coming for Christmas?, and Merry Memories. Rating drops for Winter Wonderlanes to 5.7 and Merry Memories to 5.6. Several recent films kept null because ratings pages did not load separately or only glued title-page strings were available (The Christmas Eve Feast, Return to Santa, Holiday Ever After, Mistletoe and Mimosas, and others)."},
+    {"id": "slate", "name": "Hallmark premiere slate", "status": "unchanged", "summary": "Eight Nights for Love and Miles to Christmas premiered yesterday. No new films premiere today or tomorrow. Next is The Snowflake Effect on December 4."},
     {"id": "bsg", "name": "Battlestar Galactica cast check", "status": "unchanged", "summary": "Paul Campbell as Billy Keikeya in Return to Santa is still the only billed Galactica veteran."},
     {"id": "specials", "name": "Countdown specials", "status": "unchanged", "summary": "December 5 at 10:00 p.m. ET remains the Bennett and Peterman special, not one of the 34 films."}
   ]
