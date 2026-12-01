@@ -1,10 +1,10 @@
 {
-  "asOf": "November 30, 2026",
-  "checkedAt": "2026-11-30T08:33:00-05:00",
-  "note": "Vote counts rose for several films. Winter Wonderlanes and Merry Memories ratings decreased slightly. Several recent titles kept null because ratings pages did not load separately.",
+  "asOf": "December 1, 2026",
+  "checkedAt": "2026-12-01T08:38:00-05:00",
+  "note": "Vote counts rose for 'Tis the Season for Setups and Holiday Touchdown: A Bears Love Story. Holiday Ever After received its first published score. Several recent titles kept null because ratings pages did not load separately.",
   "films": {
-    "setups": {"tt": "tt40644230", "title": "'Tis the Season for Setups", "rating": 6.1, "votes": 499},
-    "bears": {"tt": "tt43662087", "title": "Holiday Touchdown: A Bears Love Story", "rating": 7.2, "votes": 919},
+    "setups": {"tt": "tt40644230", "title": "'Tis the Season for Setups", "rating": 6.1, "votes": 505},
+    "bears": {"tt": "tt43662087", "title": "Holiday Touchdown: A Bears Love Story", "rating": 7.2, "votes": 964},
     "mr-mrs": {"tt": "tt46070651", "title": "Mr. & Mrs. Christmas", "rating": 5.8, "votes": 484},
     "wonderlanes": {"tt": "tt46071555", "title": "Winter Wonderlanes", "rating": 5.7, "votes": 447},
     "forgotten": {"tt": "tt46071998", "title": "Forgotten Holiday", "rating": 7.0, "votes": 624},
@@ -26,7 +26,7 @@
     "delivered": {"tt": "tt41442843", "title": "Christmas Delivered", "rating": 7.2, "votes": 41},
     "feast": {"tt": "tt43655245", "title": "The Christmas Eve Feast", "rating": null, "votes": null},
     "return-santa": {"tt": "tt46076498", "title": "Return to Santa", "rating": null, "votes": null},
-    "disney": {"tt": "tt39126701", "title": "Holiday Ever After: A Disney World Wish Come True", "rating": null, "votes": null},
+    "disney": {"tt": "tt39126701", "title": "Holiday Ever After: A Disney World Wish Come True", "rating": 6.7, "votes": 765},
     "eight-nights": {"tt": "tt43746550", "title": "Eight Nights for Love", "rating": null, "votes": null},
     "miles": {"tt": "tt40629979", "title": "Miles to Christmas", "rating": null, "votes": null},
     "biltmore": {"tt": "tt39380754", "title": "A Grand Biltmore Christmas", "rating": null, "votes": null},
@@ -39,7 +39,7 @@
     "save-the-date": {"tt": "tt46076940", "title": "Save the Date for Christmas", "rating": null, "votes": null}
   },
   "feeds": [
-    {"id": "imdb", "name": "IMDb user ratings", "status": "partial", "summary": "Morning check November 30. Vote rises for 'Tis the Season for Setups, Mr. & Mrs. Christmas, Forgotten Holiday, Who's Coming for Christmas?, and Merry Memories. Rating drops for Winter Wonderlanes to 5.7 and Merry Memories to 5.6. Several recent films kept null because ratings pages did not load separately or only glued title-page strings were available (The Christmas Eve Feast, Return to Santa, Holiday Ever After, Mistletoe and Mimosas, and others)."},
+    {"id": "imdb", "name": "IMDb user ratings", "status": "partial", "summary": "Morning check December 1. Vote rises for 'Tis the Season for Setups (505) and Holiday Touchdown: A Bears Love Story (964). Holiday Ever After received its first published score of 6.7 with 765 votes. Several recent films kept null because ratings pages did not load separately or only glued title-page strings were available (The Most Wonderful Secret, The Snowflake Effect, The Christmas Eve Feast, Return to Santa, Eight Nights for Love, Miles to Christmas, Mistletoe and Mimosas, and others)."},
     {"id": "slate", "name": "Hallmark premiere slate", "status": "unchanged", "summary": "Eight Nights for Love and Miles to Christmas premiered yesterday. No new films premiere today or tomorrow. Next is The Snowflake Effect on December 4."},
     {"id": "bsg", "name": "Battlestar Galactica cast check", "status": "unchanged", "summary": "Paul Campbell as Billy Keikeya in Return to Santa is still the only billed Galactica veteran."},
     {"id": "specials", "name": "Countdown specials", "status": "unchanged", "summary": "December 5 at 10:00 p.m. ET remains the Bennett and Peterman special, not one of the 34 films."}
