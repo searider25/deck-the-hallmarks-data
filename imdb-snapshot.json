@@ -1,18 +1,18 @@
 {
-  "asOf": "December 2, 2026",
-  "checkedAt": "2026-12-02T08:35:00-05:00",
-  "note": "Vote counts rose for Holiday Touchdown: A Bears Love Story, Mr. & Mrs. Christmas, Winter Wonderlanes, What If Christmas, and Mistletoe and Mimosas. Double Booked for the Holidays rating adjusted to 6.2 with 450 votes. Several recent titles kept null because ratings pages did not load separately or pages disagreed.",
+  "asOf": "December 3, 2026",
+  "checkedAt": "2026-12-03T08:45:00-05:00",
+  "note": "Vote counts rose for 'Tis the Season for Setups, Holiday Touchdown: A Bears Love Story, and Merry Memories. Adopting St. Nick updated to 7.0 with 526 votes. The Christmas Eve Feast received its first published score of 6.9 (230). Several recent titles kept null because ratings pages did not load separately.",
   "films": {
-    "setups": {"tt": "tt40644230", "title": "'Tis the Season for Setups", "rating": 6.1, "votes": 505},
-    "bears": {"tt": "tt43662087", "title": "Holiday Touchdown: A Bears Love Story", "rating": 7.2, "votes": 976},
+    "setups": {"tt": "tt40644230", "title": "'Tis the Season for Setups", "rating": 6.1, "votes": 515},
+    "bears": {"tt": "tt43662087", "title": "Holiday Touchdown: A Bears Love Story", "rating": 7.2, "votes": 998},
     "mr-mrs": {"tt": "tt46070651", "title": "Mr. & Mrs. Christmas", "rating": 5.8, "votes": 488},
     "wonderlanes": {"tt": "tt46071555", "title": "Winter Wonderlanes", "rating": 5.7, "votes": 457},
     "forgotten": {"tt": "tt46071998", "title": "Forgotten Holiday", "rating": 7.0, "votes": 624},
     "what-if": {"tt": "tt46072491", "title": "What If Christmas", "rating": 6.7, "votes": 531},
     "whos-coming": {"tt": "tt43636041", "title": "Who's Coming for Christmas?", "rating": 6.8, "votes": 470},
-    "st-nick": {"tt": "tt43749818", "title": "Adopting St. Nick", "rating": 7.1, "votes": 476},
+    "st-nick": {"tt": "tt43749818", "title": "Adopting St. Nick", "rating": 7.0, "votes": 526},
     "danish": {"tt": "tt46066911", "title": "A Danish Christmas", "rating": 6.4, "votes": 542},
-    "merry-memories": {"tt": "tt46075438", "title": "Merry Memories", "rating": 5.6, "votes": 272},
+    "merry-memories": {"tt": "tt46075438", "title": "Merry Memories", "rating": 5.6, "votes": 280},
     "unplugged": {"tt": "tt46075500", "title": "Holiday Unplugged", "rating": 6.5, "votes": 402},
     "promises": {"tt": "tt46075510", "title": "A Season of Promises", "rating": 7.0, "votes": 494},
     "cowboy": {"tt": "tt46075976", "title": "My Christmas Cowboy", "rating": 6.2, "votes": 449},
@@ -24,7 +24,7 @@
     "secret": {"tt": "tt46076602", "title": "The Most Wonderful Secret", "rating": null, "votes": null},
     "snowflake": {"tt": "tt46076619", "title": "The Snowflake Effect", "rating": null, "votes": null},
     "delivered": {"tt": "tt41442843", "title": "Christmas Delivered", "rating": 7.2, "votes": 41},
-    "feast": {"tt": "tt43655245", "title": "The Christmas Eve Feast", "rating": null, "votes": null},
+    "feast": {"tt": "tt43655245", "title": "The Christmas Eve Feast", "rating": 6.9, "votes": 230},
     "return-santa": {"tt": "tt46076498", "title": "Return to Santa", "rating": null, "votes": null},
     "disney": {"tt": "tt39126701", "title": "Holiday Ever After: A Disney World Wish Come True", "rating": 6.7, "votes": 765},
     "eight-nights": {"tt": "tt43746550", "title": "Eight Nights for Love", "rating": null, "votes": null},
@@ -39,7 +39,7 @@
     "save-the-date": {"tt": "tt46076940", "title": "Save the Date for Christmas", "rating": null, "votes": null}
   },
   "feeds": [
-    {"id": "imdb", "name": "IMDb user ratings", "status": "partial", "summary": "Morning check December 2. Vote rises for Holiday Touchdown: A Bears Love Story (976), Mr. & Mrs. Christmas (488), Winter Wonderlanes (457), What If Christmas (531), and Mistletoe and Mimosas (451). Double Booked for the Holidays updated to 6.2 (450). Adopting St. Nick pages disagreed so kept prior 7.1 (476). Several recent films kept null because ratings pages did not load separately or only glued title-page strings were available (The Most Wonderful Secret, The Snowflake Effect, The Christmas Eve Feast, Return to Santa, Eight Nights for Love, Miles to Christmas, and others)."},
+    {"id": "imdb", "name": "IMDb user ratings", "status": "partial", "summary": "Morning check December 3. Vote rises for 'Tis the Season for Setups (515), Holiday Touchdown: A Bears Love Story (998), and Merry Memories (280). Adopting St. Nick updated to 7.0 (526). The Christmas Eve Feast received its first published score of 6.9 (230). Several recent films kept null because ratings pages did not load separately or only glued title-page strings were available (The Most Wonderful Secret, The Snowflake Effect, Return to Santa, Eight Nights for Love, Miles to Christmas, and others)."},
     {"id": "slate", "name": "Hallmark premiere slate", "status": "unchanged", "summary": "No new films premiere today or tomorrow. Next is The Snowflake Effect on December 4."},
     {"id": "bsg", "name": "Battlestar Galactica cast check", "status": "unchanged", "summary": "Paul Campbell as Billy Keikeya in Return to Santa is still the only billed Galactica veteran."},
     {"id": "specials", "name": "Countdown specials", "status": "unchanged", "summary": "December 5 at 10:00 p.m. ET remains the Bennett and Peterman special, not one of the 34 films."}
