@@ -1,9 +1,9 @@
 {
-  "asOf": "December 3, 2026",
-  "checkedAt": "2026-12-03T08:45:00-05:00",
-  "note": "Vote counts rose for 'Tis the Season for Setups, Holiday Touchdown: A Bears Love Story, and Merry Memories. Adopting St. Nick updated to 7.0 with 526 votes. The Christmas Eve Feast received its first published score of 6.9 (230). Several recent titles kept null because ratings pages did not load separately.",
+  "asOf": "December 4, 2026",
+  "checkedAt": "2026-12-04T07:50:00-05:00",
+  "note": "Vote count for 'Tis the Season for Setups rose to 519. Holiday Touchdown: A Bears Love Story ratings page disagreed with the title page so existing numbers kept. Several recent titles kept null because no separate ratings pages loaded.",
   "films": {
-    "setups": {"tt": "tt40644230", "title": "'Tis the Season for Setups", "rating": 6.1, "votes": 515},
+    "setups": {"tt": "tt40644230", "title": "'Tis the Season for Setups", "rating": 6.1, "votes": 519},
     "bears": {"tt": "tt43662087", "title": "Holiday Touchdown: A Bears Love Story", "rating": 7.2, "votes": 998},
     "mr-mrs": {"tt": "tt46070651", "title": "Mr. & Mrs. Christmas", "rating": 5.8, "votes": 488},
     "wonderlanes": {"tt": "tt46071555", "title": "Winter Wonderlanes", "rating": 5.7, "votes": 457},
@@ -39,8 +39,8 @@
     "save-the-date": {"tt": "tt46076940", "title": "Save the Date for Christmas", "rating": null, "votes": null}
   },
   "feeds": [
-    {"id": "imdb", "name": "IMDb user ratings", "status": "partial", "summary": "Morning check December 3. Vote rises for 'Tis the Season for Setups (515), Holiday Touchdown: A Bears Love Story (998), and Merry Memories (280). Adopting St. Nick updated to 7.0 (526). The Christmas Eve Feast received its first published score of 6.9 (230). Several recent films kept null because ratings pages did not load separately or only glued title-page strings were available (The Most Wonderful Secret, The Snowflake Effect, Return to Santa, Eight Nights for Love, Miles to Christmas, and others)."},
-    {"id": "slate", "name": "Hallmark premiere slate", "status": "unchanged", "summary": "No new films premiere today or tomorrow. Next is The Snowflake Effect on December 4."},
+    {"id": "imdb", "name": "IMDb user ratings", "status": "partial", "summary": "Morning check December 4. Vote count rose for 'Tis the Season for Setups (519). Holiday Touchdown: A Bears Love Story ratings page showed 7.1/1K while title page showed glued 7.2/10964, so existing 7.2 (998) kept. Several recent films kept null because ratings pages did not load separately or only glued title-page strings were available (The Most Wonderful Secret, The Snowflake Effect, Return to Santa, Eight Nights for Love, Miles to Christmas, and others)."},
+    {"id": "slate", "name": "Hallmark premiere slate", "status": "unchanged", "summary": "The Snowflake Effect premieres today. Next is A Grand Biltmore Christmas on December 5."},
     {"id": "bsg", "name": "Battlestar Galactica cast check", "status": "unchanged", "summary": "Paul Campbell as Billy Keikeya in Return to Santa is still the only billed Galactica veteran."},
     {"id": "specials", "name": "Countdown specials", "status": "unchanged", "summary": "December 5 at 10:00 p.m. ET remains the Bennett and Peterman special, not one of the 34 films."}
   ]
