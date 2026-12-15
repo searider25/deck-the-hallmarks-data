@@ -1,7 +1,7 @@
 {
-  "asOf": "December 14, 2026",
-  "checkedAt": "2026-12-14T19:00:00-05:00",
-  "note": "Vote counts rose for several films; ratings updated for Holiday Touchdown: A Bears Love Story to 7.1 (1100), A Danish Christmas to 6.2 (781), Christmas Delivered to 6.5 (440), The Christmas Eve Feast to 6.8 (381), and Holiday Ever After to 6.2 (1700). First published scores for The Snowflake Effect 7.0 (299), Return to Santa 7.4 (586), and Miles to Christmas 6.9 (327). Several recent titles remain null because ratings pages did not load or only glued title-page strings were available.",
+  "asOf": "December 15, 2026",
+  "checkedAt": "2026-12-15T07:15:00-05:00",
+  "note": "No IMDb rating or vote count changes since December 14; several recent titles remain without published scores.",
   "films": {
     "setups": {"tt": "tt40644230", "title": "'Tis the Season for Setups", "rating": 6.1, "votes": 558},
     "bears": {"tt": "tt43662087", "title": "Holiday Touchdown: A Bears Love Story", "rating": 7.1, "votes": 1100},
@@ -39,7 +39,7 @@
     "save-the-date": {"tt": "tt46076940", "title": "Save the Date for Christmas", "rating": null, "votes": null}
   },
   "feeds": [
-    {"id": "imdb", "name": "IMDb user ratings", "status": "partial", "summary": "December 14 check. Vote counts rose for 'Tis the Season for Setups (558), Mr. & Mrs. Christmas (519), Forgotten Holiday (719), What If Christmas (579), Who's Coming for Christmas? (543), Adopting St. Nick (573), Merry Memories (302), My Christmas Cowboy (551), and Mistletoe and Mimosas (541). Ratings updated for Holiday Touchdown: A Bears Love Story to 7.1 (1100; ratings and title pages agreed), A Danish Christmas to 6.2 (781), Christmas Delivered to 6.5 (440), The Christmas Eve Feast to 6.8 (381), and Holiday Ever After to 6.2 (1700). First published scores: The Snowflake Effect 7.0 (299), Return to Santa 7.4 (586), Miles to Christmas 6.9 (327). Several recent films kept null because no separate ratings pages loaded or only glued title-page strings were available (The Most Wonderful Secret, A Grand Biltmore Christmas, An Angel in My Stocking, Eight Nights for Love, Christmas in Canterbury, Snow Globe Town, Noelle Nomads, Hearts All Aglow, Barking All the Way, and Save the Date for Christmas)."},
+    {"id": "imdb", "name": "IMDb user ratings", "status": "partial", "summary": "December 15 check. Ratings and vote counts unchanged from December 14 for all films with published scores. Several recent films remain null because no separate ratings pages loaded or only glued title-page strings were available (The Most Wonderful Secret, A Grand Biltmore Christmas, An Angel in My Stocking, Eight Nights for Love, Christmas in Canterbury, Snow Globe Town, Noelle Nomads, Hearts All Aglow, Barking All the Way, and Save the Date for Christmas)."},
     {"id": "slate", "name": "Hallmark premiere slate", "status": "unchanged", "summary": "No new premieres today or tomorrow. Next is Hearts All Aglow on December 18."},
     {"id": "bsg", "name": "Battlestar Galactica cast check", "status": "unchanged", "summary": "Paul Campbell as Billy Keikeya in Return to Santa is still the only billed Galactica veteran."},
     {"id": "specials", "name": "Countdown specials", "status": "unchanged", "summary": "December 5 at 10:00 p.m. ET remains the Bennett and Peterman special, not one of the 34 films."}
