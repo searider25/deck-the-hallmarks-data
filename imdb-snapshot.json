@@ -1,14 +1,14 @@
 {
-  "asOf": "December 18, 2026",
-  "checkedAt": "2026-12-18T07:10:00-05:00",
-  "note": "Updated vote counts for several films; several recent titles remain without published scores, and ratings pages for some could not be fully confirmed.",
+  "asOf": "December 19, 2026",
+  "checkedAt": "2026-12-19T07:45:00-05:00",
+  "note": "Updated vote counts for three films and added the first published score for Snow Globe Town; The Christmas Eve Feast retained due to page disagreement; several recent titles remain without scores.",
   "films": {
-    "setups": {"tt": "tt40644230", "title": "'Tis the Season for Setups", "rating": 6.0, "votes": 587},
+    "setups": {"tt": "tt40644230", "title": "'Tis the Season for Setups", "rating": 6.0, "votes": 588},
     "bears": {"tt": "tt43662087", "title": "Holiday Touchdown: A Bears Love Story", "rating": 7.1, "votes": 1200},
-    "mr-mrs": {"tt": "tt46070651", "title": "Mr. & Mrs. Christmas", "rating": 5.8, "votes": 551},
+    "mr-mrs": {"tt": "tt46070651", "title": "Mr. & Mrs. Christmas", "rating": 5.8, "votes": 554},
     "wonderlanes": {"tt": "tt46071555", "title": "Winter Wonderlanes", "rating": 5.6, "votes": 527},
     "forgotten": {"tt": "tt46071998", "title": "Forgotten Holiday", "rating": 7.0, "votes": 783},
-    "what-if": {"tt": "tt46072491", "title": "What If Christmas", "rating": 6.7, "votes": 633},
+    "what-if": {"tt": "tt46072491", "title": "What If Christmas", "rating": 6.7, "votes": 636},
     "whos-coming": {"tt": "tt43636041", "title": "Who's Coming for Christmas?", "rating": 6.7, "votes": 589},
     "st-nick": {"tt": "tt43749818", "title": "Adopting St. Nick", "rating": 7.0, "votes": 615},
     "danish": {"tt": "tt46066911", "title": "A Danish Christmas", "rating": 6.2, "votes": 825},
@@ -32,15 +32,15 @@
     "biltmore": {"tt": "tt39380754", "title": "A Grand Biltmore Christmas", "rating": null, "votes": null},
     "angel": {"tt": "tt46064715", "title": "An Angel in My Stocking", "rating": null, "votes": null},
     "canterbury": {"tt": "tt43750204", "title": "Christmas in Canterbury", "rating": null, "votes": null},
-    "snow-globe": {"tt": "tt41783274", "title": "Snow Globe Town", "rating": null, "votes": null},
+    "snow-globe": {"tt": "tt41783274", "title": "Snow Globe Town", "rating": 7.4, "votes": 531},
     "nomads": {"tt": "tt46076883", "title": "Noelle Nomads", "rating": null, "votes": null},
     "hearts": {"tt": "tt46076903", "title": "Hearts All Aglow", "rating": null, "votes": null},
     "barking": {"tt": "tt46076921", "title": "Barking All the Way", "rating": null, "votes": null},
     "save-the-date": {"tt": "tt46076940", "title": "Save the Date for Christmas", "rating": null, "votes": null}
   },
   "feeds": [
-    {"id": "imdb", "name": "IMDb user ratings", "status": "partial", "summary": "December 18 check. Vote counts updated for several films including 'Tis the Season for Setups, Mr. & Mrs. Christmas, Winter Wonderlanes, Forgotten Holiday, What If Christmas, Who's Coming for Christmas?, Adopting St. Nick, A Danish Christmas, Merry Memories, Holiday Unplugged, and A Season of Promises. Several recent films remain null (The Most Wonderful Secret, Eight Nights for Love, A Grand Biltmore Christmas, An Angel in My Stocking, Christmas in Canterbury, Snow Globe Town, Noelle Nomads, Hearts All Aglow, Barking All the Way, and Save the Date for Christmas); ratings pages for some of these did not load and title pages showed only glued strings which were ignored."},
-    {"id": "slate", "name": "Hallmark premiere slate", "status": "ok", "summary": "Hearts All Aglow premieres today December 18. Next is Barking All the Way on December 19."},
+    {"id": "imdb", "name": "IMDb user ratings", "status": "partial", "summary": "December 19 check. Vote counts updated for 'Tis the Season for Setups, Mr. & Mrs. Christmas, and What If Christmas. Snow Globe Town received its first published score of 7.4 with 531 votes. The Christmas Eve Feast ratings page (6.7/465) disagreed with the title page, so original 6.8 (381) retained. Several recent films remain null (The Most Wonderful Secret, Eight Nights for Love, A Grand Biltmore Christmas, An Angel in My Stocking, Christmas in Canterbury, Noelle Nomads, Hearts All Aglow, Barking All the Way, and Save the Date for Christmas)."},
+    {"id": "slate", "name": "Hallmark premiere slate", "status": "ok", "summary": "Barking All the Way premieres today December 19. Next is Save the Date for Christmas on December 20."},
     {"id": "bsg", "name": "Battlestar Galactica cast check", "status": "unchanged", "summary": "Paul Campbell as Billy Keikeya in Return to Santa is still the only billed Galactica veteran."},
     {"id": "specials", "name": "Countdown specials", "status": "unchanged", "summary": "December 5 at 10:00 p.m. ET remains the Bennett and Peterman special, not one of the 34 films."}
   ]
