@@ -1,9 +1,9 @@
 {
-  "asOf": "December 20, 2026",
-  "checkedAt": "2026-12-20T07:15:00-05:00",
-  "note": "Updated vote counts and some ratings for multiple films, added the first published score for The Most Wonderful Secret; The Christmas Eve Feast retained due to page disagreement; several recent titles remain without scores.",
+  "asOf": "December 21, 2026",
+  "checkedAt": "2026-12-21T07:20:00-05:00",
+  "note": "Vote count for 'Tis the Season for Setups increased to 595; The Christmas Eve Feast and Return to Santa retained due to page disagreement; several recent titles remain without scores.",
   "films": {
-    "setups": {"tt": "tt40644230", "title": "'Tis the Season for Setups", "rating": 6.0, "votes": 592},
+    "setups": {"tt": "tt40644230", "title": "'Tis the Season for Setups", "rating": 6.0, "votes": 595},
     "bears": {"tt": "tt43662087", "title": "Holiday Touchdown: A Bears Love Story", "rating": 7.1, "votes": 1200},
     "mr-mrs": {"tt": "tt46070651", "title": "Mr. & Mrs. Christmas", "rating": 5.8, "votes": 558},
     "wonderlanes": {"tt": "tt46071555", "title": "Winter Wonderlanes", "rating": 5.6, "votes": 527},
@@ -39,8 +39,8 @@
     "save-the-date": {"tt": "tt46076940", "title": "Save the Date for Christmas", "rating": null, "votes": null}
   },
   "feeds": [
-    {"id": "imdb", "name": "IMDb user ratings", "status": "partial", "summary": "December 20 check. Vote counts updated for several films including 'Tis the Season for Setups, Mr. & Mrs. Christmas, Forgotten Holiday, What If Christmas, Who's Coming for Christmas?, Adopting St. Nick, A Danish Christmas, Merry Memories, Holiday Unplugged, Mistletoe and Mimosas, Double Booked for the Holidays, and Holiday Ever After. Ratings adjusted for Forgotten Holiday (to 6.9), Adopting St. Nick (to 6.9), Double Booked for the Holidays (to 6.1), and Holiday Ever After (to 6.0). The Most Wonderful Secret received its first published score of 5.2 with 328 votes. The Christmas Eve Feast ratings page (6.7/465) disagreed with the title page, so original 6.8 (381) retained. Several recent films remain null (Eight Nights for Love, A Grand Biltmore Christmas, An Angel in My Stocking, Christmas in Canterbury, Noelle Nomads, Hearts All Aglow, Barking All the Way, and Save the Date for Christmas)."},
-    {"id": "slate", "name": "Hallmark premiere slate", "status": "ok", "summary": "Save the Date for Christmas premieres today December 20, the final new film of the season."},
+    {"id": "imdb", "name": "IMDb user ratings", "status": "partial", "summary": "December 21 check. Vote count for 'Tis the Season for Setups updated to 595. The Christmas Eve Feast ratings page (6.7/465) disagreed with the title page, so original 6.8 (381) retained. Return to Santa ratings page (7.3/708) disagreed with the title page, so original 7.4 (586) retained. Several recent films remain null (Eight Nights for Love, A Grand Biltmore Christmas, An Angel in My Stocking, Christmas in Canterbury, Noelle Nomads, Hearts All Aglow, Barking All the Way, and Save the Date for Christmas)."},
+    {"id": "slate", "name": "Hallmark premiere slate", "status": "ok", "summary": "Save the Date for Christmas premiered yesterday December 20, the final new film of the season; no new premieres today or tomorrow."},
     {"id": "bsg", "name": "Battlestar Galactica cast check", "status": "unchanged", "summary": "Paul Campbell as Billy Keikeya in Return to Santa is still the only billed Galactica veteran."},
     {"id": "specials", "name": "Countdown specials", "status": "unchanged", "summary": "December 5 at 10:00 p.m. ET remains the Bennett and Peterman special, not one of the 34 films."}
   ]
